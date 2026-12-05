@@ -442,6 +442,36 @@ $n_u\le d^*_uX^{kf}(1+\tfrac1{fk})^{fk}\le eD^*\Gamma_0^{-2}$.
 $e_6\le C(L+m^2L/k)+2$.
 \end{proof}}
 
+\paragraph{Variation of the auxiliary primes.}
+Fix the data and the shift of \S\ref{sec:theta-chain}, including the
+weights $a_t,b_t$ and the interlacing parameter $\Delta$. At an embedding
+$\rho$, suppress $\rho$ from the word coordinates and put
+$V(u)=\prod_{i<j}(u_i-u_j)$. The Weyl factors for the integral weight
+are $\lambda^{(0)}_{\rho,i}-\lambda^{(0)}_{\rho,j}+j-i=u_i-u_j$.
+For two words, the ratio of adjacent interior gaps in either direction
+is at most $8\Delta$, since the gaps are integers in $[1,8\Delta]$.
+For interior pairs at distance $d=j-i\ge2$, the gaps lie between
+$4\Delta(d-1)$ and $4\Delta(d+1)$. Their total contribution to the
+absolute logarithmic variation is at most
+$k\sum_{d=2}^{k-1}2/(d-1)\le2k(1+\log k)$.
+There are at most $2k$ pairs meeting an endpoint. Their gaps change by
+at most $8k\Delta$, since the top endpoints are fixed, the first
+coordinate elsewhere varies in an interval of width $4k\Delta$, and
+each interior coordinate varies by at most $4\Delta$. Each gap is at
+least one, so its ratio in either direction is at most $1+8k\Delta$.
+It follows that $|\log(V(u)/V(u'))|\ll k\log(k\Delta)$ with an
+absolute constant.
+
+In $X_u/X_{u'}$ the common $D^*$, $\operatorname{mass}(k)$ and $I_\Pi$
+cancel, as do the Weyl denominators. Thus the logarithm of this ratio
+is $-1/(fk)$ times the sum over $\rho$ of the logarithmic Vandermonde
+ratios, and is $O(\log(k\Delta))$. In
+Proposition~\ref{prop:height-prime}(v), the factor $\Gamma_0^{-2/(fk)}$
+is common and the logarithmic interval displacements differ by at
+most $\log(1+1/(fk))$. Since $\Delta\le x^{c_\Delta}$ and $k\ge x$
+by \eqref{eq:arithmetic-ranks}, every pair of selected primes satisfies
+$|\log T_u-\log T_{u'}|\ll_{c_\Delta}\log k$.
+
 \subsection{The base lattice}
 
 Write $\lambda_\rho=(\lambda_{\rho1},\ldots,\lambda_{\rho k})$ for

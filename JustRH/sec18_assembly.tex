@@ -76,6 +76,24 @@ $e_5\ll_\varepsilon\mathcal B$. Since $b\le\mathcal B$, this proves
 \eqref{eq:assembly-excess}.
 \end{proof}
 
+The base spread is nonnegative, since $\mu_{\max}(M_u)\ge\mu^M_u$ and
+the weights $d_u$ are positive. Also
+\[
+ V_M\le \max_u\mu_{\max}(M_u)-\langle\mu^M_u\rangle
+                 +A\log\frac{\max_u T_u}{\min_u T_u}.
+\]
+On the same words, Proposition~\ref{prop:height-base-max} bounds the
+maximal slope by $O_\varepsilon(N_Tay)$ and
+Proposition~\ref{prop:height-base} bounds the negative mean by
+$O_\varepsilon(N_Tay(1+m/k))$, with $m/k\le1/x$. The prime spread
+in \S\ref{sec:heights} is $O_{c_\Delta}(\log k)$. Since $A\le2N_Ta$
+and $\log k\ll_\varepsilon y$ for the prescribed ranks, we have
+$V_M\ll_{\varepsilon,c_\Delta}N_Tay$. As $N_Ta\le\mathcal B$,
+\eqref{eq:assembly-excess} gives
+\[
+ D_{u_0}\le e_1+9\bar e_2+O_{\varepsilon,c_\Delta}(y\mathcal B).
+\]
+
 \paragraph{An alternative mean-slope input.}
 If the other gain, source and height inequalities have been established
 for the original family and the other Bessel and cutoff hypotheses
@@ -102,22 +120,9 @@ the original family. A bound
 $\overline\ell^{\mathrm{int}}=O_\varepsilon(y\mathcal B)$, uniform
 over the selected mesh points and windows, would preserve the error
 order. When both alternatives are available one may use the smaller
-allowance.
-
-To estimate $V_M$ on the base lattices, write
-\[
- V_M\le \max_u\mu_{\max}(M_u)-\langle\mu^M_u\rangle
-                 +A\log\frac{\max_u T_u}{\min_u T_u}.
-\]
-Propositions~\ref{prop:height-base} and~\ref{prop:height-base-max}
-bound the first two terms by $O_\varepsilon(N_Tay)$ on the
-chosen base lattices. Since $A\le2N_Ta$ and $\log k\ll_\varepsilon y$,
-it suffices for $V_M\ll_\varepsilon y\mathcal B$ to verify the
-auxiliary-prime spread of \citep[Definition~18.9, (K7)]{adriazola-grh}
-on these words,
-\[
- \log\frac{\max_u T_u}{\min_u T_u}\ll_\varepsilon\log k .
-\]
+allowance. Under the corresponding alternative hypotheses, the window
+budget below includes the applicable allowance on its left side, or
+absorbs it into the error if it is uniformly $O_{\varepsilon,c_\Delta}(y\mathcal B)$.
 
 \subsection{Selection on the windows}
 
@@ -129,7 +134,8 @@ bound on $s+\mu_{\max}(R)$ in this metric.
 
 \begin{hypothesis}[\openinputB]\label{hyp:assembly-windows}
 For arbitrarily small $0<\varepsilon<1/52$ there exist
-$J\ge3/2$, $K>0$, $0<\kappa_\varepsilon<1$ and
+$J\ge3/2$, $K>0$, the fixed word exponent $c_\Delta\ge0$ of
+\S\ref{sec:theta-chain}, $0<\kappa_\varepsilon<1$ and
 $0<\delta_\varepsilon<1$ with the following
 property for arbitrarily large $Y$. There are primes $q,d$ of Proposition~\ref{prop:field-window}
 on one window $[U_0,U_0^J]\supseteq[Y,Y^{3/2}]$ and a mesh
@@ -144,7 +150,7 @@ For these choices there are weights, nodes and lifts as in
 \S\ref{sec:theta-chain} for which
 Proposition~\ref{prop:assembly-excess} applies and
 \begin{equation}\label{eq:assembly-budget}
- e_1+9\bar e_2+8V_M
+ e_1+9\bar e_2
        \le (1-\delta_\varepsilon)x_i^{5\varepsilon}\mathcal B .
 \end{equation}
 All constants are uniform over the points and windows for this
@@ -155,7 +161,8 @@ The mesh exponent $\kappa_\varepsilon$ and the budget margin
 $\delta_\varepsilon$ are independent constants, both fixed before
 choosing the windows.
 
-Any uniform estimate $e_1+\bar e_2+V_M\ll_\varepsilon
+The budget including $8V_M$ is sufficient, since $V_M\ge0$.
+Any uniform estimate $e_1+\bar e_2\ll_\varepsilon
 x^{4\varepsilon}\mathcal B$ suffices for \eqref{eq:assembly-budget}
 at large $x$. Lemma~\ref{lem:weight-count} gives the translate counts at all shifts.
 If the lattices come from a family indexed by shifts, one selects
@@ -170,11 +177,12 @@ Hypothesis~\ref{hyp:one-shift-arithmetic} and the Riemann hypothesis.
 
 \begin{proof}
 Fix $\varepsilon$ from Hypothesis~\ref{hyp:assembly-windows}. Let
-$C_\varepsilon$ bound the error in \eqref{eq:assembly-excess} in
-units of $x^\varepsilon\mathcal B$. Choose $Y$ large enough that
-$C_\varepsilon Y^{-4\varepsilon}\le\delta_\varepsilon$.
-At every mesh point, \eqref{eq:assembly-excess}
-and \eqref{eq:assembly-budget} give $D_{u_0}\le x^{5\varepsilon}\mathcal B$.
+$C_{\varepsilon,c_\Delta}$ bound the error after absorbing $8V_M$ in
+\eqref{eq:assembly-excess}, in units of $x^\varepsilon\mathcal B$.
+Choose a window with $Y$ large enough that
+$C_{\varepsilon,c_\Delta}Y^{-4\varepsilon}\le\delta_\varepsilon$.
+Since $x\ge Y$ at each mesh point, \eqref{eq:assembly-budget} then gives
+$D_{u_0}\le x^{5\varepsilon}\mathcal B$ at every mesh point.
 Lemma~\ref{lem:chain-nodes} gives \eqref{eq:weight-ranges}, completing
 Hypothesis~\ref{hyp:one-shift-arithmetic}.
 
@@ -186,7 +194,7 @@ Lemma~\ref{lem:sparse-sampling}, now gives the Riemann hypothesis.
 
 \begin{theoremA}
 Suppose that for arbitrarily small $\varepsilon>0$ there are constants
-$K>0$, $0<\kappa_\varepsilon<1$, $0<\delta_\varepsilon<1$ and
+$K>0$, $c_\Delta\ge0$, $0<\kappa_\varepsilon<1$, $0<\delta_\varepsilon<1$ and
 arbitrarily large $Y$ with the following property. For one pair of
 primes $q,d$ as in Proposition~\ref{prop:field-window} on the window
 $[Y,Y^{3/2}]$ there is a mesh
