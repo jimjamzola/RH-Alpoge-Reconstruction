@@ -2,6 +2,8 @@
 
 ## I1 · Map and terminal normalization
 
+The [descent audit](period_map_descent.md) traces the native terminal class sum, locates the missing printed evaluation and gives the field and ideal tests for a common scalar.
+
 **First datum.** Identify the coefficient field by an isomorphism $F\simeq D.what₂.LL$ compatible with the embeddings on the CM data, then give the rational source and line realizations $J_0,J_R$. For each stage of the chosen word, denote by $S_{j,c}$ the coefficient-space coordinate map at class $c$ and by $\theta_j$ the level class bijection to the native type. The proposed $J_j$ sends the value at $c$ to $S_{j,c}$ times that value at coordinate $\theta_j c$. This is an isomorphism of the spaces of equivariant functions if the stabilizers and their representations correspond: evaluation at representatives identifies each function space with the product of the corresponding invariant fibers. Restrict at the ends to the prescribed subspaces. No specific native class representative can be fixed from the printed choice of “compatible level data” alone. [JustRH §7][chain] · [Issue #16, IDs 4–10][i16]
 
 For each $j$, with $d,c$ the chosen target and source class representatives, the needed entry equation is
