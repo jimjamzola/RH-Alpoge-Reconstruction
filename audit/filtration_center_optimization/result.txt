@@ -1,0 +1,30 @@
+c=0 J=1/4 Phi=3/8
+c=1/10 J=1/4 Phi=11/40
+c=1/5 J=1/4 Phi=7/40
+c=1/4 J=1/4 Phi=1/8
+c=3/10 J=3/10 Phi=3/20
+scalar fixtures, clipping, ties, weights and two-node control passed
+slopes=(1, -1) retained=(0, 1) J0=1 optimum=0 at 1
+slopes=(1, 1) retained=(0, 1) J0=0 optimum=-1 at 1
+slopes=(1, 1, -2, 2) retained=(0, 2) J0=3/4 optimum=1/2 at 1
+256 source and truncated chord checks
+480 dimension-tail bounds
+4320 exact sweeps, 73440 grid points, 367200 feasibility comparisons
+'FiltrationCenter.translatedSourceCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.marginDecomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.perspectiveConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.translatedCostConcaveOnCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.translatedCostMonotoneTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.costCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.costTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.finiteBreakpointMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.balancedMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.translatedFeasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.radLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.Fmono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.Fmix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.spectralConcave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.spectralOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.spectralMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.spectralFeasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiltrationCenter.sourceMean' depends on axioms: [propext, Classical.choice, Quot.sound]
