@@ -57,18 +57,18 @@ For every commutative ring $R$ the $R$-span of the canonical bideterminants of s
 \noindent Only the stability under $\GL_n(\mathcal O)$ is used below, and it has a one-line proof: for $g\in\GL_n(\mathcal O)$ the Cauchy--Binet formula gives $\Delta_S(g^{\mathsf T}X)=\sum_{\#T=\#S}\det\big((g^{\mathsf T})_{S,T}\big)\Delta_T(X)$, so the row action maps a canonical bideterminant to an $\mathcal O$-linear combination of canonical bideterminants of the same shape; the same computation applies to a rectangular matrix of indeterminates.
 
 \begin{definition}\label{r1:def:H}
-Let $(v,s)$ be a position, $j$ a level, and $\Lambda\subset Q_v^{N_j}$ a $W_v$-lattice. Choose $g\in\GL_{N_j}(Q_v)$ whose columns form a basis of $\Lambda$, and let $g_s=\sigma^s(\rho_v(g))\in\GL_{N_j}(\cK)$. Put
+Let $(v,s)$ be a position, $j$ a level, and $\Lambda\subset Q_v^{N_j}$ a $W_v$-lattice. Choose $g\in\GL_{N_j}(Q_v)$ whose columns form a basis of $\Lambda$. We use this frame (the dual frame would be $g^{-\mathsf T}$). Write $g_s=\sigma^s(\rho_v(g))\in\GL_{N_j}(\cK)$ and $h=\lambda^\natural(N_j)$. With substitutions in the argument of a polynomial read literally, put
 \[
-H_{s}(\Lambda)=\det(g_s)^{-\lambda^\natural(N_j)}\ \big\{F(g_s^{-1}\,\cdot\,):\ F\in\Wl_{\nu^\natural}\big\}\subset V_{\nu^\natural},
+H_s(\Lambda)=\big\{\det(g_s)^{-h}F_0(g_s^{-1}X):F_0\in\Wl_{\nu^\natural}\big\}\subset V_{\nu^\natural},
 \]
-that is, $F\in H_s(\Lambda)$ exactly when $\det(g_s)^{\lambda^\natural(N_j)}F(g_s^{\mathsf T}X)$ lies in $\Wl_{\nu^\natural}$ (we write the row action as substitution of $g_s^{\mathsf T}X$ for $X$, so that $F(g_s^{-1}\cdot)$ means the inverse substitution). For a lattice tuple $L=(L_v)_v$ of level $j$ put
+that is, $F\in H_s(\Lambda)$ exactly when $P_g(X)=\det(g_s)^h F(g_s X)$ lies in $\Wl_{\nu^\natural}$. For a lattice tuple $L=(L_v)_v$ of level $j$ put
 \[
 \cX_j=\bigotimes_v\bigotimes_{s\in\mathbb Z/n'_v}V_{\nu^{\natural,(j)}_{v,s}},\qquad H_j(L)=\bigotimes_v\bigotimes_sH_s(L_v),
 \]
 the tensor product of $\mathcal O$-lattices inside the tensor product of $\cK$-spaces.
 \end{definition}
 
-The lattice $H_s(\Lambda)$ does not depend on the basis $g$, because two bases differ by an element of $\GL_{N_j}(W_v)$, whose image under $\sigma^s\circ\rho_v$ lies in $\GL_{N_j}(\mathcal O)$, and $\Wl_{\nu}$ is stable under $\GL_{N_j}(\mathcal O)$ by Theorem~\ref{r1:thm:bidet}, while the determinant of such an element is a unit.
+For $U\in\GL_{N_j}(W_v)$ put $U_s=\sigma^s(\rho_v(U))$. Then $P_{gU}(X)=\det(U_s)^h P_g(U_s X)$. The determinant is a unit and both $U_s$ and $U_s^{-1}$ preserve $\Wl_{\nu^\natural}$ by Theorem~\ref{r1:thm:bidet}. Thus $H_s(\Lambda)$ is independent of the basis.
 
 \begin{lemma}[Edges]\label{r1:lem:edge}
 Let $(\Lambda'',\Lambda)$ be an edge of type $i$ at the orbit $v$ in the sense of Section~\ref{sec:onelift}, that is $p\Lambda\subset\Lambda''\subset\Lambda$ and $\dim_{k_v}\Lambda/\Lambda''=i$. Then for every position $s$
@@ -101,7 +101,7 @@ The \emph{chain at $p$} consists of the following data for each level $0\le j\le
 A \emph{form} of level $j$ is a function $F$ on $C_j\times\cL_j$ with values in $\cX_j$ such that $F(c,\gamma L)=\rho_{j,c}(\gamma)F(c,L)$ for $\gamma\in\Gamma_{j,c}$. The form is \emph{integral} when $F(c,L)\in H_j(L)$ for all $(c,L)$. We write $\cF_j$ and $\Int_j$ as in Definition~\ref{chaindatum}.
 \end{definition}
 
-In the normalization of Proposition~\ref{covariance}(iii) the character $\chi_{j,c}$ is trivial. A character with values in $\mathcal O^\times$ would change nothing below. Under $\iota$ and~\eqref{r1:eq:pos}, $\rho_{j,c}$ is the action of Section~\ref{sec:kernels} on the polynomial models of the weights $\lambda_\tau$, transported at the odd positions by the isomorphism between the model of a weight with the action $g\mapsto(g^{-1})^{\mathsf T}$ and the model of the dual weight with the action $g$; at an odd position $\iota\tau_{v,s}(\gamma)=\sigma^s\rho_v(\bar\gamma)$ and $\bar\gamma=(\gamma^{-1})^{\mathsf T}$ for a unitary matrix in an orthonormal basis.
+In the normalization of Proposition~\ref{covariance}(iii) the component character $\chi_{j,c}$ is trivial. A unit-valued character preserves the lattice assertion below. Write $R_\beta(a)G(X)=\det(a)^{\beta(n)}G(a^{\mathsf T}X)$ for a weight of length $n$. The factor at $(v,s)$ is $R_{\lambda^\natural}(\gamma_{v,s}^{-\mathsf T})$. Thus the matrix argument of $R_{\lambda_\tau}$ in Section~\ref{sec:kernels} is the inverse transpose in the component frames. Indeed at an odd position $\iota\tau_{v,s}(\gamma)=\sigma^s\rho_v(\bar\gamma)$ by~\eqref{r1:eq:pos}, $\bar\gamma=(\gamma^{-1})^{\mathsf T}$ in an orthonormal basis, and $R_{\lambda^\ast}(a^{-\mathsf T})\simeq R_\lambda(a)$ over $\cK$. For the scalar comparison in Lemma~\ref{r1:lem:S2}, take $N_j,N_{j+1}$ even and $\tau=\tau_{v,s}$. With $w=w_{j+1}(v,s)$, $n_\tau=\lambda^{(j)}_{v,s}(N_j)+w$ and $e_\tau=w+c_j$, the residual exponents on $\tau(\det\gamma)$ and $\tau(\det\gamma')$ after including the two powers of $\chi$ in Definition~\ref{a8:def:frame}(iii) are $c_*-c_j$ and $c_j-c_*$, respectively, where $c_*=N_{j+1}/2+a_j=N_j/2+a_{j+1}$. They vanish for $c_j=c_*$, a choice left open in part~(i).
 
 Since $\gamma_{v,s}$ maps a basis of $(L_v)_s$ to a basis of $((\gamma L)_v)_s$, the action $\rho_{j,c}(\gamma)$ maps $H_j(L)$ onto $H_j(\gamma L)$. This is property (b) of Definition~\ref{chaindatum}. The forms of level $j$ are the vector-valued automorphic forms of weight $(\lambda_\tau)_{\tau\in\Phi}$ on the definite unitary group of rank $N_j$ with the level structure fixed by the components, written in the coordinates of the orbits; under $\iota$ the polynomial model at $(v,s)$ is the polynomial model of the archimedean weight at $\tau_{v,s}$ by~\eqref{r1:eq:pos}.
 
@@ -603,22 +603,31 @@ The columns of height one are the last $\nu^{(j+1)}(1)-\nu^{(j+1)}(2)$ columns, 
 The coefficients in the frame variables $y_{s,i,a}$ of the operator $P_I$ of Section~\ref{sec:valuation} are, by the Cauchy--Binet formula $\det\big(\sum_ay_{i,a}D_{a,I(i')}\big)=\sum_R\det y_{\cdot,R}\det D_{R,I}$, the products $\pm\prod_c\det D_{R_c,I_c}$ with arbitrary rows. So the hypotheses of Theorem~\ref{r1:thm:ent-even} for all $(R_c,S_c)$ are the bounds of Theorem~\ref{thm:valuation} for all coefficients of $\langle P_I,f\rangle$, with the exponents of Lemma~\ref{r1:lem:shape}.
 
 \begin{lemma}[change of frames, even positions]\label{r1:lem:frame-even}
-Let $g\in\GL_n(\cK)$ and $g'\in\GL_{n'}(\cK)$. For $G\in V_\nu$ put $(g\cdot G)(X)=G(g^{\mathsf T}X)$, and for a series $f$ in $D$ put $(g,g')\cdot f(D)=f(g^{\mathsf T}D(g')^{-\mathsf T})$. Then
+Let $g\in\GL_n(\cK)$ and $g'\in\GL_{n'}(\cK)$. For $G\in V_\nu$ put $(g\cdot G)(X)=G(g^{\mathsf T}X)$, and for a series $f$ in $D$ put $(g,g')\cdot f(D)=f(g^{-1}Dg')$. Then
 \[
 \big\langle\mathcal T(g\cdot G),\ (g,g')\cdot f\big\rangle(Y)=\det(g)^{-k}\,\langle\mathcal T(G),f\rangle\big((g')^{\mathsf T}Y\big),
 \]
-that is, the pairing is equivariant for the row actions on the source model, the kernel variables and the target model, up to the factor $\det(g)^{k}$.
+where the series uses the inverse transpose of the substitution on the differential symbols.
 \end{lemma}
 
 \begin{proof}
-Substituting $D\mapsto g^{\mathsf T}D(g')^{-\mathsf T}$ and $Y\mapsto(g')^{\mathsf T}Y$ replaces $DY$ by $g^{\mathsf T}DY$, hence $(DY)_{[n]}$ by $g^{\mathsf T}(DY)_{[n]}$, so $\mathcal T(G)(g^{\mathsf T}D(g')^{-\mathsf T},(g')^{\mathsf T}Y)=\det(g)^k\,\mathcal T(g\cdot G)(D,Y)$. The pairing satisfies $\langle P(g^{\mathsf T}D(g')^{-\mathsf T}),f\rangle=\langle P,(g,g')^{-1}\cdot f\rangle$ for every polynomial $P$ in $D$, because $\langle P,f\rangle=(P(\partial)f)(0)$ and the chain rule. Applying this with $P=\mathcal T(G)(\cdot,(g')^{\mathsf T}Y)$ and replacing $f$ by $(g,g')\cdot f$ gives the claim.
+Put $M(D)=g^{\mathsf T}D(g')^{-\mathsf T}$. Since $M(D)(g')^{\mathsf T}Y=g^{\mathsf T}DY$, we have
+\[
+\mathcal T(G)(M(D),(g')^{\mathsf T}Y)=\det(g)^k\,\mathcal T(g\cdot G)(D,Y).
+\]
+For the entrywise pairing $M^{\mathsf T}(D)=gD(g')^{-1}$. By the chain rule for $P(\partial)f(0)$,
+$\langle P\circ M,f\circ M^{-\mathsf T}\rangle=\langle P,f\rangle$. Apply this with $P=\mathcal T(G)(\cdot,(g')^{\mathsf T}Y)$.
 \end{proof}
 
-At an even position the frame change of~\eqref{r1:eq:coords} is the substitution of Lemma~\ref{r1:lem:frame-even} with $g=\sigma^s\rho_v(\varphi_{c,v}^{-1}\cdot\text{basis of }L_v)$ and $g'$ the same for $L'_v$. The determinant factors $\det(g)^{-\lambda^\natural(N_j)}$ and $\det(g')^{-\lambda^{\natural}(N_{j+1})}$ of Definition~\ref{r1:def:H} and the factor $\det(g)^k$ of Lemma~\ref{r1:lem:frame-even} combine, since $-\lambda^{\natural,(j)}(N_j)+k=w_{j+1}(v,s)=-\lambda^{\natural,(j+1)}(N_{j+1})$, to $\big(\det g/\det g'\big)^{w_{j+1}(v,s)}$, whose valuation is $w_{j+1}(v,s)(\len L'_v-\len L_v)$. These are the even-position terms of the factor $p^{\mu_v(j+1)(\len L_v-\len L'_v)}$ in $\kappa_j$, with the opposite sign, so they cancel.
+Let $A,B$ be the images under $\sigma^s\rho_v$ of column bases of $L_v,L'_v$ in the component coordinates. At an even position, replacing the embedded frames $\varphi,\varphi'$ by $\varphi A,\varphi' B$ in~\eqref{r1:eq:coords} gives the series $f(A^{-\mathsf T}DB^{\mathsf T})$. Apply Lemma~\ref{r1:lem:frame-even} with $g=A^{\mathsf T}$ and $g'=B^{\mathsf T}$. Write $h=\lambda^{\natural,(j)}(N_j)$ and $h'=\lambda^{\natural,(j+1)}(N_{j+1})$. Expressing the input in terms of $\det(A)^hG(AX)$ and testing the output at $BY$ gives the factor
+\[
+\det(A)^{-h}\det(A)^k\det(B)^{h'}=(\det A/\det B)^{w_{j+1}(v,s)},
+\]
+since $-h+k=w_{j+1}(v,s)=-h'$. Its valuation is $w_{j+1}(v,s)(\len L'_v-\len L_v)$, cancelling the even contribution in $\kappa_j$.
 
 \subsubsection{The odd positions}
 
-At an odd position the model weight is the dual of $\lambda^{(j)}$ and the transfer of the jet operator uses the adjugate of $Y$ . We state the needed fact.
+At an odd position the model weight is the dual of $\lambda^{(j)}$ and the transfer of the jet operator uses the adjugate of $Y$. Part (b) of (N2) assumes the odd analogue of Lemma~\ref{r1:lem:frame-even}. For the same column bases $A,B$ take $g=A^{\mathsf T}$ and $g'=B^{\mathsf T}$, now with $D\mapsto ADB^{-1}$ on the series by~\eqref{r1:eq:coords} and $D\mapsto A^{-\mathsf T}DB^{\mathsf T}$ on the symbols.
 
 \begin{hypothesis}[(N2)]\label{r1:hyp:H2}
 At every odd position $s$ of every orbit, the transfer of the jet operator $\mathcal J_j$ has the two properties proved above at even positions: (a) Theorem~\ref{r1:thm:ent-even}, with the exponent $\min(h'_c,i_0)-\#(S_c\cap[i_0])$ in~\eqref{r1:eq:entcond} replaced by $\#(S_c\cap[i_0])$ and with the columns of $\nu^{(j+1)}_{v,s}$; (b) Lemma~\ref{r1:lem:frame-even}, with the determinant factors combining to $\big(\det g/\det g'\big)^{-w_{j+1}(v,s)}$.
